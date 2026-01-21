@@ -1,0 +1,97 @@
+/* Importing a Google Font to give it a modern, premium feel */
+@import url("https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&family=Playfair+Display:wght@700&display=swap");
+
+/* Reset and Global Styles */
+body {
+  /* Use of Background Gradient and Font Family */
+  background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+  color: #2d3436;
+  font-family: "Poppins", sans-serif;
+  line-height: 1.6;
+  /* Box Model Properties */
+  margin: 0;
+  padding: 40px 20px;
+  font-size: 16px;
+}
+
+/* Typography - Creating Visual Hierarchy */
+h1 {
+  font-family: "Playfair Display", serif;
+  font-size: 50px;
+  color: #2c3e50;
+  text-align: center;
+  margin-bottom: 50px;
+  /* Adding a subtle text shadow for depth */
+  border-bottom: 4px solid #6c5ce7;
+  padding-bottom: 15px;
+}
+
+h2 {
+  font-size: 32px;
+  color: #6c5ce7;
+  margin-top: 60px;
+  padding-left: 15px;
+  border-left: 8px solid #6c5ce7;
+  border-radius: 10px;
+}
+
+h3 {
+  font-size: 22px;
+  color: #4834d4;
+  margin-top: 30px;
+  padding: 10px 0;
+}
+
+h4 {
+  font-size: 18px;
+  color: #2d3436;
+  margin-bottom: 5px;
+}
+
+p {
+  background-color: #ffffff;
+  padding: 20px;
+  border-radius: 12px;
+  font-size: 16px;
+  /* Box Shadow for the 'Floating' effect */
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+  margin-bottom: 30px;
+}
+
+/* Media Elements - Box Model Mastery */
+img {
+  display: inline;
+  margin: 20px 0;
+  /* margin-left: 50px;
+  width: 30%; */
+  /* Border and Border Radius */
+  border: 5px solid #ffffff;
+  border-radius: 20px;
+  /* Box Shadow to give it a 'shortlist' quality */
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15);
+}
+
+iframe {
+}
+
+audio {
+  width: 100%;
+  margin: 10px 0 20px 0;
+  /* Border Radius for modern look */
+  border-radius: 50px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+/* Special styling for the 'ins' tag used in your movie titles */
+ins {
+  text-decoration: none;
+  color: #ed2e2e;
+  font-weight: 600;
+}
+
+/* Centering the content for a professional layout */
+body {
+  max-width: 900px;
+  margin-left: auto;
+  margin-right: auto;
+}
